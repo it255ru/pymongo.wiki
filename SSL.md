@@ -1,0 +1,2 @@
+УСТАНОВКА БЕСПЛАТНОГО SSL СЕРТИФИКАТА С ПОМОЩЬЮ LETSENCRYPT И CERTBOT
+https://defpython.ru/ustanovka_besplatnogo_ssl_sertifikata_s_pomosczu_letsencrypt_i_certbot
